@@ -47,7 +47,7 @@ Recuerda crear el archivo .env como referencia del .env.example
 
 ### Hosting
 
-- Vercel
+- [Cloudflare Pages](https://password-generator-app-9fq.pages.dev/)
 
 ### CI
 
